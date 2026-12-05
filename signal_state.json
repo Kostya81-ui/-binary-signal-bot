@@ -1,8 +1,8 @@
 {
   "last_signals": {
     "USD/JPY": {
-      "time": "2026-11-30 21:45:00",
-      "direction": "PUT",
+      "time": "2026-12-05 13:25:00",
+      "direction": "CALL",
       "score": 5
     },
     "EUR/USD": {
@@ -11,9 +11,9 @@
       "score": 4
     },
     "GBP/USD": {
-      "time": "2026-11-28 20:30:00",
+      "time": "2026-12-05 13:25:00",
       "direction": "PUT",
-      "score": 5
+      "score": 6
     },
     "USD/CHF": {
       "time": "2026-11-30 21:45:00",
@@ -21,13 +21,13 @@
       "score": 5
     },
     "NZD/USD": {
-      "time": "2026-11-30 21:45:00",
-      "direction": "CALL",
-      "score": 6
+      "time": "2026-12-05 13:25:00",
+      "direction": "PUT",
+      "score": 5
     },
     "USD/CAD": {
-      "time": "2026-11-28 12:35:00",
-      "direction": "PUT",
+      "time": "2026-12-05 13:25:00",
+      "direction": "CALL",
       "score": 5
     },
     "EUR/JPY": {
